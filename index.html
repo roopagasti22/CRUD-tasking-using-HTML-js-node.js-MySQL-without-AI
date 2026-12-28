@@ -1,8 +1,13 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> c52ce43f20a464f6673406606edd5098285aa7d1
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<<<<<<< HEAD
     <meta name="description" content="A simple user registration and CRUD application.">
     <title>User Manager | CRUD</title>
     <script src="/script.js" defer></script>
@@ -287,5 +292,79 @@
             </section>
         </div>
     </main>
+=======
+    <title>CRUD Registration Form</title>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h2>User Registration Form</h2>
+
+    <form id="regId">
+
+        <input
+            type="text"
+            name="firstName"
+            placeholder="First Name"
+            id="FIRSTName"
+            required
+        >
+
+        <br><br>
+
+        <input
+            type="text"
+            name="lastName"
+            placeholder="Last Name"
+            id="LASTName"
+            required
+        >
+
+        <br><br>
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Email ID"
+            id="emailId"
+            required
+        >
+
+        <br><br>
+
+        <input
+            type="password"
+            name="password"
+            placeholder="Password"
+            id="password"
+            required
+        >
+
+        <br><br>
+
+        <input type="submit" value="Register">
+
+    </form>
+
+    <p id="message"></p>
+
+    <h2>Registered Users</h2>
+    <button type="button" id="loadUsers">Load Users</button>
+    <p id="usersMessage"></p>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody id="usersTableBody"></tbody>
+    </table>
+
+>>>>>>> c52ce43f20a464f6673406606edd5098285aa7d1
 </body>
 </html>
